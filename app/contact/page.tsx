@@ -9,10 +9,12 @@ export default function ContactPage() {
 
     const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
         event.preventDefault();
+        const form = event.currentTarget; // Capture form reference immediately
+
         setLoading(true);
         setResult("Sending...");
 
-        const formData = new FormData(event.currentTarget);
+        const formData = new FormData(form);
         formData.append("access_key", "8e11d835-9a9d-4ef0-a48a-a8a8772839d4"); // Your key here
 
         try {
@@ -24,7 +26,7 @@ export default function ContactPage() {
             const data = await response.json();
             if (data.success) {
                 setResult("Inquiry sent! We'll reply within 24h.");
-                event.currentTarget.reset();
+                form.reset(); // Safe to reuse form reference here
             } else {
                 setResult("Error—try again or email directly.");
             }
