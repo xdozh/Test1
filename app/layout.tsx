@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     description: "Premium digital studio building the future.",
 };
 
+import { SpeedInsights } from "@vercel/speed-insights/next"
+
 export default function RootLayout({
     children,
 }: Readonly<{
@@ -33,6 +35,7 @@ export default function RootLayout({
                 <SmoothScroll>
                     <Header />
                     {children}
+                    <SpeedInsights />
                     <Footer />
                 </SmoothScroll>
             </body>
