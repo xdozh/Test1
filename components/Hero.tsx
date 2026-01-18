@@ -13,6 +13,41 @@ export default function Hero({ logos }: { logos: string[] }) {
 
     const y = useTransform(scrollYProgress, [0, 1], ["0%", "50%"])
 
+    const desktopVideoRef = useRef<HTMLVideoElement>(null)
+    const mobileVideoRef = useRef<HTMLVideoElement>(null)
+
+    useEffect(() => {
+        const setupVideo = (video: HTMLVideoElement | null) => {
+            if (!video) return
+
+            // Set initial start time
+            if (video.readyState >= 1) {
+                video.currentTime = 3
+            } else {
+                video.onloadedmetadata = () => {
+                    video.currentTime = 3
+                }
+            }
+
+            const handleTimeUpdate = () => {
+                if (video.currentTime >= 8) {
+                    video.pause() // Stop at 8s
+                }
+            }
+
+            video.addEventListener("timeupdate", handleTimeUpdate)
+            return () => video.removeEventListener("timeupdate", handleTimeUpdate)
+        }
+
+        const cleanupDesktop = setupVideo(desktopVideoRef.current)
+        const cleanupMobile = setupVideo(mobileVideoRef.current)
+
+        return () => {
+            if (cleanupDesktop) cleanupDesktop()
+            if (cleanupMobile) cleanupMobile()
+        }
+    }, [])
+
     return (
         <div ref={ref} id="hero" className="relative h-[100svh] w-full overflow-hidden">
             {/* Background - Sticky effect */}
@@ -22,43 +57,22 @@ export default function Hero({ logos }: { logos: string[] }) {
             >
                 {/* Desktop Video */}
                 <video
-                    ref={(el) => {
-                        if (el) {
-                            el.ontimeupdate = () => {
-                                if (el.currentTime >= 8) {
-                                    el.pause()
-                                }
-                            }
-                            // Ensure starts inside the buffer if it resets
-                            el.onplay = () => {
-                                if (el.currentTime < 3) el.currentTime = 3
-                            }
-                        }
-                    }}
+                    ref={desktopVideoRef}
                     src="/hero-bg.mp4"
                     autoPlay
                     muted
+                    loop={false}
                     playsInline
                     className="hidden md:block w-full h-full object-cover opacity-60 scale-110"
                 />
 
                 {/* Mobile Video */}
                 <video
-                    ref={(el) => {
-                        if (el) {
-                            el.ontimeupdate = () => {
-                                if (el.currentTime >= 8) {
-                                    el.pause()
-                                }
-                            }
-                            el.onplay = () => {
-                                if (el.currentTime < 3) el.currentTime = 3
-                            }
-                        }
-                    }}
+                    ref={mobileVideoRef}
                     src="/mobile-hero.mp4"
                     autoPlay
                     muted
+                    loop={false}
                     playsInline
                     className="block md:hidden w-full h-full object-cover opacity-60 scale-110"
                 />
