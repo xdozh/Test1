@@ -114,7 +114,7 @@ export default function Home() {
                         OPERATIONS INTO <br />
                         <span className="text-neon">AUTOPILOT?</span>
                     </h2>
-                    <Link href="/contact">
+                    <Link href="https://calendly.com/theballersae/30min" target="_blank">
                         <button className="px-10 py-5 bg-neon text-black text-lg rounded-full hover:scale-105 transition-transform duration-300 font-bold tracking-wider hover:shadow-[0_0_40px_rgba(204,255,0,0.5)]">
                             BOOK STRATEGY CALL
                         </button>

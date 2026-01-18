@@ -143,9 +143,9 @@ export default function ServicesPage() {
                             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                         </button>
                     </Link>
-                    <Link href="/contact?type=discovery">
-                        <button className="px-10 py-5 bg-neon text-black text-lg rounded-full hover:scale-105 transition-transform duration-300 font-bold tracking-wider shadow-[0_0_30px_rgba(204,255,0,0.3)] hover:shadow-[0_0_50px_rgba(204,255,0,0.5)]">
-                            Book Discovery
+                    <Link href="https://calendly.com/theballersae/30min" target="_blank" className="w-full md:w-auto">
+                        <button className="w-full md:w-auto px-10 py-5 bg-neon text-black text-lg rounded-full hover:scale-105 transition-transform duration-300 font-bold tracking-wider hover:shadow-[0_0_40px_rgba(204,255,0,0.5)] flex items-center justify-center gap-2">
+                            Book Discovery <ArrowRight className="w-5 h-5" />
                         </button>
                     </Link>
                 </div>

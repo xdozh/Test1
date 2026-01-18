@@ -67,8 +67,8 @@ export default function Header() {
             </nav>
 
             <div className="pointer-events-auto hidden md:block">
-                <Link href="/contact">
-                    <button className="px-6 py-3 border border-neon/50 text-neon text-xs font-bold uppercase tracking-widest rounded-full hover:bg-neon hover:text-black transition-all duration-300 hover:shadow-[0_0_20px_rgba(204,255,0,0.3)]">
+                <Link href="https://calendly.com/theballersae/30min" target="_blank">
+                    <button className="bg-neon text-black px-6 py-2.5 rounded-full font-bold text-sm tracking-wide hover:shadow-[0_0_20px_rgba(204,255,0,0.4)] transition-all transform hover:scale-105">
                         Book Strategy Call
                     </button>
                 </Link>
@@ -164,7 +164,7 @@ function MobileMenu({ navLinks, closeMenu }: { navLinks: { name: string; href: s
                         transition={{ delay: 0.4 }}
                         className="mt-8"
                     >
-                        <Link href="/contact" onClick={closeMenu}>
+                        <Link href="https://calendly.com/theballersae/30min" target="_blank" onClick={closeMenu}>
                             <button className="px-10 py-4 bg-neon text-black font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-transform shadow-[0_0_20px_rgba(204,255,0,0.3)]">
                                 Book Strategy Call
                             </button>
