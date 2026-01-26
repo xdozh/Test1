@@ -50,9 +50,22 @@ export default function ContactPage() {
                         We’ll show you where automation and a better website can change the game.
                     </p>
 
-                    <div className="space-y-2 text-zinc-500 text-sm">
-                        <p>EMAIL: theballersae@gmail.com</p>
-                        <p>RESPONSE TIME: WITHIN 24 HOURS</p>
+                    <div className="space-y-8 text-zinc-400">
+                        <div className="space-y-2">
+                            <p className="text-neon text-xs tracking-widest font-bold">PHONE</p>
+                            <p className="text-sm hover:text-white transition-colors">+971 56 45 58911</p>
+                            <p className="text-sm hover:text-white transition-colors">+971 54 218 3908</p>
+                            <p className="text-sm hover:text-white transition-colors">+971 56 983 0901</p>
+                        </div>
+                        <div className="space-y-2">
+                            <p className="text-neon text-xs tracking-widest font-bold">EMAIL</p>
+                            <p className="text-sm hover:text-white transition-colors">Sales@theballers.xyz</p>
+                            <p className="text-sm hover:text-white transition-colors">Support@theballers.xyz</p>
+                        </div>
+                        <div className="space-y-2">
+                            <p className="text-neon text-xs tracking-widest font-bold">ADDRESS</p>
+                            <p className="text-sm">905F, Ibn Battuta Gate Building Office Complex,<br />Jebel Ali, Dubai, UAE</p>
+                        </div>
                     </div>
                 </div>
 

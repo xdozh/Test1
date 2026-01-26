@@ -16,8 +16,34 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
+    metadataBase: new URL("https://theballers.xyz"),
     title: "The Ballers | New-Gen Digital Transformers",
-    description: "Premium digital studio building the future.",
+    description:
+        "The Ballers is a premier digital studio situated at the intersection of design and technology. We engineer high-octane web experiences, future-proof branding, and immersive digital ecosystems for the world's most ambitious visionaries. We are the new generation of digital transformers, defining what's next in the digital era.",
+    openGraph: {
+        title: "The Ballers | New-Gen Digital Transformers",
+        description:
+            "The Ballers is a premier digital studio situated at the intersection of design and technology. We engineer high-octane web experiences, future-proof branding, and immersive digital ecosystems for the world's most ambitious visionaries. We are the new generation of digital transformers, defining what's next in the digital era.",
+        url: "https://theballers.xyz",
+        siteName: "The Ballers",
+        images: [
+            {
+                url: "/Ballers_Logo/logo-ballers.png",
+                width: 1200,
+                height: 630,
+                alt: "The Ballers Logo",
+            },
+        ],
+        locale: "en_US",
+        type: "website",
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "The Ballers | New-Gen Digital Transformers",
+        description:
+            "The Ballers is a premier digital studio situated at the intersection of design and technology. We engineer high-octane web experiences, future-proof branding, and immersive digital ecosystems for the world's most ambitious visionaries. We are the new generation of digital transformers, defining what's next in the digital era.",
+        images: ["/Ballers_Logo/logo-ballers.png"],
+    },
 };
 
 import { SpeedInsights } from "@vercel/speed-insights/next"
