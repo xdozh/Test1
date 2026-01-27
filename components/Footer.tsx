@@ -34,6 +34,33 @@ export default function Footer() {
                     ))}
                 </nav>
 
+                {/* Contact Grid */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16 w-full max-w-5xl mb-16 border-t border-white/5 pt-16">
+                    <div className="flex flex-col gap-4 text-left items-center md:items-start">
+                        <h4 className="text-neon text-xs tracking-[0.2em] font-bold">PHONE</h4>
+                        <div className="flex flex-col gap-2 text-sm text-zinc-400">
+                            <a href="tel:+971564558911" className="hover:text-white transition-colors">+971 56 45 58911</a>
+                            <a href="tel:+971542183908" className="hover:text-white transition-colors">+971 54 218 3908</a>
+                            <a href="tel:+971569830901" className="hover:text-white transition-colors">+971 56 983 0901</a>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-col gap-4 text-left items-center md:items-start">
+                        <h4 className="text-neon text-xs tracking-[0.2em] font-bold">EMAIL</h4>
+                        <div className="flex flex-col gap-2 text-sm text-zinc-400">
+                            <a href="mailto:Sales@theballers.xyz" className="hover:text-white transition-colors">Sales@theballers.xyz</a>
+                            <a href="mailto:Support@theballers.xyz" className="hover:text-white transition-colors">Support@theballers.xyz</a>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-col gap-4 text-left items-center md:items-start">
+                        <h4 className="text-neon text-xs tracking-[0.2em] font-bold">ADDRESS</h4>
+                        <p className="text-sm text-zinc-400 leading-relaxed">
+                            905F, Ibn Battuta Gate Building Office Complex, Jebel Ali, Dubai, UAE
+                        </p>
+                    </div>
+                </div>
+
                 {/* Copyright / Extra Info */}
                 <div className="text-zinc-600 text-xs uppercase tracking-widest mt-12">
                     © {new Date().getFullYear()} The Ballers. All Rights Reserved.
